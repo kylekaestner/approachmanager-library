@@ -1,0 +1,26 @@
+# Whitelist: only the app's own code goes to the (public) repo kylekaestner/approachmanager-library.
+# Never: data/ library/ out/ dist/ build/ specs/ (licensed or private chart/NetJets data), CLAUDE.md / PLAN.md,
+# NetJets decoders, chart-specific scripts, the E-Jet wasm patch + harness.
+/*
+!/.gitignore
+!/README.md
+!/approach_manager.py
+!/approach_manager_gui.pyw
+!/chart_viewer.py
+!/fss_vfs.py
+!/crj_nav.py
+!/defaults.json
+!/installer/
+!/plates/
+/plates/*
+!/plates/plate_gen.py
+!/plates/sid_gen.py
+!/tools/
+/tools/*
+!/tools/simxml.py
+!/tools/check_simxml.py
+!/tools/terrain.py
+!/tools/batch_plates.py
+!/tools/chart_build.py
+!/tools/nonpublic.py
+__pycache__/
